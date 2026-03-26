@@ -1,0 +1,8 @@
+{
+  "name": "JD's PolVerse AI",
+  "description": "An advanced multimodal, multi-agent chatbot system for learning, mental wellness, coding, and multilingual support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
